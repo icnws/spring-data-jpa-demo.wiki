@@ -21,6 +21,7 @@ http://forum.spring.io/forum/jpa-orm
 http://projects.spring.io/spring-data-jpa/
 ### 官方examples
 https://github.com/spring-projects/spring-data-examples
+
 https://github.com/spring-projects/spring-data-examples/tree/master/jpa
 ### SpringDataJpa的Specification查询
 https://my.oschina.net/u/2434456/blog/596938
